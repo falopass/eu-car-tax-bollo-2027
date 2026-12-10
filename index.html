@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Italy Bollo Auto 2027 Regional Car Tax Rates (21 Jurisdictions) — Open MIT Dataset</title>
+  <meta name="description" content="Open JSON and CSV dataset of 2027 Italy Bollo Auto regional kW/Euro class road tax rates, Superbollo rules, and exemptions across 21 regions and autonomous provinces." />
+  <link rel="canonical" href="https://falopass.github.io/eu-car-tax-bollo-2027/" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "Italy Bollo Auto 2027 Regional Car Tax Rates (21 Jurisdictions)",
+  "description": "Open JSON and CSV dataset of 2027 Italy Bollo Auto regional kW/Euro class road tax rates, Superbollo rules, and exemptions across 21 regions and autonomous provinces.",
+  "url": "https://falopass.github.io/eu-car-tax-bollo-2027/",
+  "license": "https://opensource.org/licenses/MIT",
+  "spatialCoverage": "Europe (Italy & 7 EU Markets)",
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "application/json",
+      "contentUrl": "https://falopass.github.io/eu-car-tax-bollo-2027/data/it-bollo-auto-2027.json"
+    },
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "text/csv",
+      "contentUrl": "https://falopass.github.io/eu-car-tax-bollo-2027/data/it-bollo-jurisdictions-2027.csv"
+    }
+  ],
+  "isBasedOn": [
+    "https://autotaxcheck.com/"
+  ]
+}
+  </script>
+  <style>
+    :root { --bg:#f7f8fa; --card:#ffffff; --ink:#13202c; --muted:#4b5b6b; --border:#dce3ea; --accent:#1d4ed8; --soft:#eef4ff; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--ink); line-height:1.55; }
+    main { max-width:960px; margin:0 auto; padding:28px 18px 56px; }
+    .badge { display:inline-block; background:var(--soft); color:var(--accent); font-weight:700; font-size:12px; padding:4px 10px; border-radius:999px; letter-spacing:.03em; }
+    h1 { margin:10px 0 8px; font-size:clamp(1.55rem,3.3vw,2.1rem); line-height:1.2; }
+    .lead { margin:0; color:var(--muted); max-width:74ch; }
+    .actions { display:flex; flex-wrap:wrap; gap:10px; margin-top:16px; }
+    .btn { display:inline-block; padding:9px 14px; border-radius:8px; text-decoration:none; font-weight:600; font-size:14px; border:1px solid var(--border); background:var(--card); color:var(--ink); }
+    .btn.primary { background:var(--accent); border-color:var(--accent); color:#fff; }
+    .kpis { display:grid; grid-template-columns:repeat(auto-fit,minmax(170px,1fr)); gap:10px; margin:20px 0; }
+    .kpi { background:var(--card); border:1px solid var(--border); border-radius:10px; padding:12px 14px; }
+    .kpi strong { display:block; font-size:1.35rem; color:var(--accent); }
+    .kpi span { font-size:12px; color:var(--muted); }
+    section { background:var(--card); border:1px solid var(--border); border-radius:12px; padding:18px 20px; margin-bottom:18px; }
+    h2 { margin:0 0 10px; font-size:1.12rem; }
+    .table-wrap { overflow-x:auto; }
+    table { width:100%; border-collapse:collapse; font-size:13.5px; }
+    th, td { text-align:left; padding:8px 10px; border-bottom:1px solid var(--border); vertical-align:top; }
+    th { font-size:11.5px; text-transform:uppercase; letter-spacing:.04em; color:var(--muted); }
+    tr:last-child td { border-bottom:none; }
+    code { background:var(--bg); padding:2px 6px; border-radius:5px; font-size:13px; }
+    footer { font-size:13px; color:var(--muted); margin-top:24px; }
+    a { color:var(--accent); }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <span class="badge">Open Data · MIT License · Updated 2026-12-10</span>
+      <h1>Italy Bollo Auto 2027 Regional Car Tax Rates (21 Jurisdictions)</h1>
+      <p class="lead">Open JSON and CSV dataset of 2027 Italy Bollo Auto regional kW/Euro class road tax rates, Superbollo rules, and exemptions across 21 regions and autonomous provinces.</p>
+      <div class="actions">
+        <a class="btn primary" href="data/it-bollo-auto-2027.json">Download it-bollo-auto-2027.json (196.2 KB)</a>
+        <a class="btn primary" href="data/it-bollo-jurisdictions-2027.csv">Download it-bollo-jurisdictions-2027.csv (3.6 KB)</a>
+        <a class="btn" href="https://autotaxcheck.com/">Open Interactive Resource (AutoTaxCheck)</a>
+        <a class="btn" href="https://github.com/falopass/eu-car-tax-bollo-2027">GitHub Repository</a>
+        <a class="btn" href="https://falopass.github.io/">All Open Datasets</a>
+      </div>
+    </header>
+
+    <div class="kpis">
+      <div class="kpi"><strong>21</strong><span>Rows in primary CSV table</span></div>
+      <div class="kpi"><strong>2</strong><span>Machine-readable files (JSON/CSV)</span></div>
+      <div class="kpi"><strong>MIT</strong><span>Open reuse license</span></div>
+      <div class="kpi"><strong>Europe (Italy &amp; 7 EU Markets)</strong><span>Geographic scope</span></div>
+    </div>
+
+    <section>
+      <h2>Dataset Preview</h2>
+      <p class="lead" style="margin-bottom:12px;">Showing first 21 of 21 rows from <code>data/it-bollo-jurisdictions-2027.csv</code>.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>code</th><th>slug</th><th>jurisdiction</th><th>verification_status</th><th>last_verified_at</th><th>authority_url</th></tr></thead>
+          <tbody>
+          <tr><td>IT-65</td><td>abruzzo</td><td>Abruzzo</td><td>verified_2026_rule_2027_pending</td><td>2026-12-02</td><td>https://aci.gov.it/approfondimento/guida-al-bollo-auto/regioni-e-province-autonome-convenz...</td></tr>
+          <tr><td>IT-77</td><td>basilicata</td><td>Basilicata</td><td>verified_2026_rule_2027_pending</td><td>2026-12-02</td><td>https://aci.gov.it/approfondimento/guida-al-bollo-auto/regioni-e-province-autonome-convenz...</td></tr>
+          <tr><td>IT-78</td><td>calabria</td><td>Calabria</td><td>verified_2026_rule_2027_pending</td><td>2026-12-02</td><td>https://tributi.regione.calabria.it/web/guest/tassa-auto</td></tr>
+          <tr><td>IT-72</td><td>campania</td><td>Campania</td><td>verified_2026_rule_2027_pending</td><td>2026-12-02</td><td>https://entrate.regione.campania.it/tassa-automobilistica-info</td></tr>
+          <tr><td>IT-45</td><td>emilia-romagna</td><td>Emilia-Romagna</td><td>verified_2026_rule_2027_pending</td><td>2026-12-02</td><td>https://aci.gov.it/approfondimento/guida-al-bollo-auto/regioni-e-province-autonome-convenz...</td></tr>
+          <tr><td>IT-36</td><td>friuli-venezia-giulia</td><td>Friuli-Venezia Giulia</td><td>verified_2026_rule_2027_pending</td><td>2026-12-02</td><td>https://aci.gov.it/approfondimento/guida-al-bollo-auto/regioni-e-province-autonome-convenz...</td></tr>
+          <tr><td>IT-62</td><td>lazio</td><td>Lazio</td><td>verified_2026_rule_2027_pending</td><td>2026-12-02</td><td>https://aci.gov.it/approfondimento/guida-al-bollo-auto/regioni-e-province-autonome-convenz...</td></tr>
+          <tr><td>IT-42</td><td>liguria</td><td>Liguria</td><td>verified_2026_rule_2027_pending</td><td>2026-12-02</td><td>https://servizi.regione.liguria.it/page/welcome/BOLLO_AUTO</td></tr>
+          <tr><td>IT-25</td><td>lombardia</td><td>Lombardia</td><td>verified_2026_rule_2027_pending</td><td>2026-12-02</td><td>https://www.regione.lombardia.it/bollo-auto-e-tributi-regionali/tassa-automobilistica-boll...</td></tr>
+          <tr><td>IT-57</td><td>marche</td><td>Marche</td><td>verified_2026_rule_2027_pending</td><td>2026-12-02</td><td>https://www.regione.marche.it/Regione-Utile/Finanze/Tassa-Automobilistica</td></tr>
+          <tr><td>IT-67</td><td>molise</td><td>Molise</td><td>verified_2026_rule_2027_pending</td><td>2026-12-02</td><td>https://www.regione.molise.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/359</td></tr>
+          <tr><td>IT-21</td><td>piemonte</td><td>Piemonte</td><td>verified_2026_rule_2027_pending</td><td>2026-12-02</td><td>https://www.regione.piemonte.it/web/temi/tributi/tassa-automobilistica-bollo-auto</td></tr>
+          <tr><td>IT-75</td><td>puglia</td><td>Puglia</td><td>verified_2026_rule_2027_pending</td><td>2026-12-02</td><td>https://aci.gov.it/approfondimento/guida-al-bollo-auto/regioni-e-province-autonome-convenz...</td></tr>
+          <tr><td>IT-88</td><td>sardegna</td><td>Sardegna</td><td>verified_2026_rule_2027_pending</td><td>2026-12-02</td><td>https://aci.gov.it/approfondimento/guida-al-bollo-auto/regioni-e-province-autonome-convenz...</td></tr>
+          <tr><td>IT-82</td><td>sicilia</td><td>Sicilia</td><td>verified_2026_rule_2027_pending</td><td>2026-12-02</td><td>https://www.regione.sicilia.it/istituzioni/regione/strutture-regionali/assessorato-economi...</td></tr>
+          <tr><td>IT-52</td><td>toscana</td><td>Toscana</td><td>verified_2026_rule_2027_pending</td><td>2026-12-02</td><td>https://aci.gov.it/approfondimento/guida-al-bollo-auto/regioni-e-province-autonome-convenz...</td></tr>
+          <tr><td>IT-55</td><td>umbria</td><td>Umbria</td><td>verified_2026_rule_2027_pending</td><td>2026-12-02</td><td>https://aci.gov.it/approfondimento/guida-al-bollo-auto/regioni-e-province-autonome-convenz...</td></tr>
+          <tr><td>IT-23</td><td>valle-daosta</td><td>Valle d’Aosta</td><td>verified_2026_rule_2027_pending</td><td>2026-12-02</td><td>https://aci.gov.it/approfondimento/guida-al-bollo-auto/regioni-e-province-autonome-convenz...</td></tr>
+          <tr><td>IT-TN</td><td>trento</td><td>Provincia autonoma di Trento</td><td>verified_2026_rule_2027_pending</td><td>2026-12-02</td><td>https://aci.gov.it/approfondimento/guida-al-bollo-auto/regioni-e-province-autonome-convenz...</td></tr>
+          <tr><td>IT-BZ</td><td>bolzano</td><td>Provincia autonoma di Bolzano</td><td>verified_2026_rule_2027_pending</td><td>2026-12-02</td><td>https://aci.gov.it/approfondimento/guida-al-bollo-auto/regioni-e-province-autonome-convenz...</td></tr>
+          <tr><td>IT-34</td><td>veneto</td><td>Veneto</td><td>verified_2026_rule_2027_pending</td><td>2026-12-02</td><td>https://www.regione.veneto.it/web/tributi-regionali/esenzioni</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <h2>Interactive Explorer &amp; Attribution</h2>
+      <p>
+        This open dataset accompanies <a href="https://autotaxcheck.com/">AutoTaxCheck (autotaxcheck.com)</a>,
+        where the complete interactive calculator or map is updated continuously without login walls.
+        Run <code>python3 scripts/inspect_dataset.py</code> locally to validate every file in <code>data/</code>.
+      </p>
+    </section>
+
+    <footer>
+      Published under the MIT License · Source: <a href="https://autotaxcheck.com/">autotaxcheck.com</a> ·
+      <a href="https://falopass.github.io/">Open Data Catalog</a>
+    </footer>
+  </main>
+</body>
+</html>
